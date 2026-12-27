@@ -1,86 +1,112 @@
-<h1 align="center">Hi 👋, I'm Himanshu Malviya</h1>
-<h3 align="center">A passionate full stack software developer from India</h3>
-<h3 align="center">I have 2300+ contributions on GitHub</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/926537/screenshots/4502924/media/18181eb39eec9784db256e246954adba.gif">
-I'm a Fullstack Software Developer 
+<div align="center">
 
+<img src="https://himanshu-malviya.vercel.app/_next/image?url=%2Fimages%2Fheadshot-portrait.webp&amp;w=640&amp;q=90" width="120" alt="Himanshu Malviya — portrait from my portfolio" />
 
-- 💬 Ask me about **Frontend**, **MERN**
+# Himanshu Malviya
 
-- 📫 How to reach me: **himanshumalviya100@gmail.com**
+### Software Engineer II @ NetApp · Applied AI · Full-Stack & Backend Engineering
 
-- ⚡ Fun fact: **I think I am funny XD**
+I build intelligent, reliable software across the stack — from scalable APIs and data systems to AI-powered products and enterprise interfaces.
 
-<h3 align="left">Connect with me</h3>
-<p align="left">
-  
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://himanshu-malviya-portfolio.netlify.app/)    [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshumalviya1512/)   [![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/TechByHimanshu)
+**Bengaluru, India · Open to remote engineering opportunities and open-source collaboration**
 
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white)](https://himanshu-malviya.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshumalviya1512/)
+[![X](https://img.shields.io/badge/X-181717?style=flat-square&logo=x&logoColor=white)](https://x.com/TechByHimanshu)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:himanshumalviya1512@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-2563EB?style=flat-square)](https://himanshu-malviya.vercel.app/Himanshu_Malviya_Resume.pdf)
 
-# 📊 My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.chartjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/logo-title.svg" alt="Chart.js" height="50" /></a>  
-<a href="https://redux.js.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" height="50" /></a>  
-<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>  
-<a href="https://mui.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="50" /></a>  
-<a href="https://styled-components.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/styled-components.png" alt="Styled Components" height="50" /></a>  
-<a href="https://jquery.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jquery.png" alt="jQuery" height="50" /></a>  
-<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="50" /></a>  
-<a href="https://chakra-ui.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/chakraui.png" alt="Chakra UI" height="50" /></a>  
 </div>
 
-</td><td valign="top" width="33%">
+---
 
+## What I build
 
+| Applied AI | Backend & systems | Full-stack engineering |
+| :--- | :--- | :--- |
+| Retrieval-augmented generation, AI assistants, LLM integrations, embeddings and generative UI | Go and Node.js services, GraphQL and REST APIs, request batching, caching and data modeling | React, Next.js and TypeScript applications, enterprise dashboards, design systems and end-to-end product features |
 
-### Backend  
-<div align="center">  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://graphql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/graphql.png" alt="GraphQL" height="50" /></a>  
-<a href="https://www.prisma.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/prisma.png" alt="Prisma" height="50" /></a>  
-<a href="https://www.strapi.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/strapi.svg" alt="Strapi" height="50" /></a>  
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" /></a>  
+I care about building software that is useful, maintainable and reliable — grounded AI experiences, fast APIs, intuitive interfaces and engineering workflows that hold up in production.
+
+## Engineering impact
+
+| **10 → 1** | **300 → 60 ms** | **27 APIs** | **90%** |
+| :---: | :---: | :---: | :---: |
+| Batched API calls | Response time after caching | Unified in one dashboard | Unit-test coverage |
+
+- **NetApp · Software Engineer II (2025–present):** Extended Go GraphQL APIs to batch alert and asset calls, built enterprise observability and alert workflows, and shipped recommended actions, reusable console components and automated tests.
+- **Nirmata · Software Engineer (2024–2025):** Optimized API caching, led an incremental React-to-Next.js migration, improved TypeScript maintainability and built MongoDB-backed APIs and dashboards.
+- **Ever Technologies · Remote Software Engineering Intern (2022):** Shipped frontend features across multiple repositories and developed APIs for pagination, filtering and sorting.
+
+[More about my experience →](https://himanshu-malviya.vercel.app/#experience)
+
+## Featured projects
+
+### RAG Design-System Assistant
+
+An AI assistant that generates design-system-compliant React components from natural-language requirements and Figma designs, grounded in real component documentation and design tokens.
+
+```mermaid
+flowchart LR
+    A["Query / Figma"] --> B["Embeddings"]
+    B --> C["Vector retrieval"]
+    C --> D["Grounded LLM output"]
+    D --> E["Interactive React preview"]
+```
+
+Built semantic retrieval, context-aware chat, a Figma-to-React pipeline and a live component playground. Reduced design-to-code effort by 50%.
+
+`OpenAI` · `RAG` · `Vector search` · `TypeScript` · `React` · `Node.js`
+
+[Explore the AI project →](https://himanshu-malviya.vercel.app/#ai)
+
+| Project | Engineering focus | Explore |
+| :--- | :--- | :--- |
+| **Job Portal** | Full-stack recruiting platform with JWT authentication, search, bookmarking and application tracking | [Source](https://github.com/himanshu-malviya15/Job-Portal) · [Demo](https://jobsportalwebite.vercel.app/) |
+| **Maruti Suzuki Arena — Pratham Contest** | Interactive app with API-driven campaign logic, game mechanics and a leaderboard | [Source](https://github.com/himanshu-malviya15/Maruti_Suzuki_Arena) |
+| **Personal portfolio** | Engineering case studies, AI architecture and professional experience | [Live](https://himanshu-malviya.vercel.app/) |
+
+## Open-source contributions
+
+I enjoy contributing to real projects, collaborating with maintainers and improving software through code, tests, documentation and bug fixes.
+
+| Project | Selected merged contributions |
+| :--- | :--- |
+| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | [Message interaction fix #24867](https://github.com/RocketChat/Rocket.Chat/pull/24867) · [Error-handling feedback #24515](https://github.com/RocketChat/Rocket.Chat/pull/24515) · [Sidebar interactions #25024](https://github.com/RocketChat/Rocket.Chat/pull/25024) |
+| [OpenMRS](https://github.com/openmrs) | [REST API URL refactor #989](https://github.com/openmrs/openmrs-esm-patient-management/pull/989) · [Shared responsive component #985](https://github.com/openmrs/openmrs-esm-patient-management/pull/985) · [Patient chart refactor #1673](https://github.com/openmrs/openmrs-esm-patient-chart/pull/1673) |
+| [OpenSauced](https://github.com/open-sauced) | [Responsive highlights #1703](https://github.com/open-sauced/app/pull/1703) · [Repository card responsiveness #1577](https://github.com/open-sauced/app/pull/1577) |
+| [p5.js](https://github.com/processing/p5.js) | [Hindi localization #1154](https://github.com/processing/p5.js-website-legacy/pull/1154) · [Translations #1127](https://github.com/processing/p5.js-website-legacy/pull/1127) |
+| [Ever Teams](https://github.com/ever-co/teams) | [Assigned/unassigned task UI #365](https://github.com/ever-co/teams/pull/365) · [Build fixes #388](https://github.com/ever-co/teams/pull/388) |
+
+[View all my merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahimanshu-malviya15&type=pullrequests)
+
+**Next focus:** AI infrastructure, LLM and agent tooling, RAG, Go services, developer platforms and full-stack open-source products. I'm interested in meaningful, sustained collaboration with open-source communities.
+
+## Technical toolkit
+
+| Domain | Technologies & practices |
+| :--- | :--- |
+| **AI engineering** | OpenAI APIs · LLM integration · RAG · Embeddings · Vector search · Prompt engineering · AI assistants |
+| **Languages** | TypeScript · JavaScript · Go · Java |
+| **Backend** | Go · Node.js · Express.js · GraphQL · REST · JWT · API caching and batching · Microservices |
+| **Frontend** | React · Next.js · Redux Toolkit · Recoil · Tailwind CSS · Framer Motion · Design systems |
+| **Data & cloud** | MongoDB · MySQL · Cassandra · Supabase · Firebase · AWS S3 / EC2 |
+| **Testing & delivery** | Jest · Playwright · Cypress · Testing Library · Docker · Linux · GitHub Actions · CI/CD |
+
+## Beyond the code
+
+**2,300+** GitHub contributions · **500+** DSA problems solved · **48k+** LinkedIn community
+
+I share software engineering insights and enjoy learning in public.
+
+---
+
+<div align="center">
+
+### Let's build something intelligent.
+
+Open to remote **Applied AI · Full-Stack · Backend Software Engineering** opportunities and open-source collaborations.
+
+[Portfolio](https://himanshu-malviya.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/himanshumalviya1512/) · [Email](mailto:himanshumalviya1512@gmail.com)
+
 </div>
-
-</td><td valign="top" width="33%">
-
-
-
-### Tools/DevOps  
-<div align="center">  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://docs.microsoft.com/en-us/powershell/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powershell.png" alt="PowerShell" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=himanshu-malviya15" alt="himanshu-malviya15" /></a> </p>
-
-<p align="left">
-</p>
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=himanshu-malviya15&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=himanshu-malviya15&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=himanshu-malviya15&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
