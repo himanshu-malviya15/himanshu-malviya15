@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://himanshu-malviya.vercel.app/_next/image?url=%2Fimages%2Fheadshot-portrait.webp&amp;w=640&amp;q=90" width="120" alt="Himanshu Malviya" />
-
 # Himanshu Malviya
 
-**Software Engineer II @ NetApp · AI Engineering · Full-Stack & Backend**
+**Software Engineer · AI Engineering · Full-Stack & Backend**
 
 Building intelligent products, scalable APIs, and developer tools.
 
