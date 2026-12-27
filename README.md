@@ -21,11 +21,16 @@ I'm a software engineer based in Bengaluru, India. At **NetApp**, I work across 
 
 **Currently exploring:** AI agents & tooling · RAG infrastructure · Go services · open-source developer platforms.
 
+## GitHub stats
+
+<p align="center">
+  <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api?username=himanshu-malviya15&amp;show_icons=true&amp;include_all_commits=true&amp;hide=contribs,stars&amp;show=prs_merged&amp;theme=github_dark&amp;hide_border=true" height="175" alt="GitHub statistics including total commits and pull requests" /></a>
+  <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=himanshu-malviya15&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" height="175" alt="Language distribution across public repositories" /></a>
+</p>
+
 ## Open source
 
-<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahimanshu-malviya15+-user%3Ahimanshu-malviya15&type=pullrequests">
-  <img src="./assets/open-source-impact.svg" width="100%" alt="Lifetime open-source contributions: 67 public merged PRs across 40 external repositories and 36 repository owners" />
-</a>
+**67 merged PRs across 40 external repositories** · [Explore contributions](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahimanshu-malviya15+-user%3Ahimanshu-malviya15&type=pullrequests)
 
 Selected contributions include feature improvements, bug fixes, localization, and developer tooling.
 
