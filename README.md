@@ -24,10 +24,10 @@ I'm a software engineer based in Bengaluru, India. At **NetApp**, I work across 
 ## Open source
 
 <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahimanshu-malviya15+-user%3Ahimanshu-malviya15&type=pullrequests">
-  <img src="./assets/open-source-footprint.svg" width="100%" alt="67 public merged PRs across 40 external repositories and 36 repository owners; charts by community and year" />
+  <img src="./assets/open-source-footprint.svg" width="100%" alt="Lifetime open-source contributions: 67 public merged PRs across 40 external repositories and 36 repository owners" />
 </a>
 
-I value contributions that solve real problems and make projects better, not just a green activity grid.
+Selected contributions include feature improvements, bug fixes, localization, and developer tooling.
 
 | Project | Selected merged work |
 | --- | --- |
@@ -37,7 +37,7 @@ I value contributions that solve real problems and make projects better, not jus
 | [Ever Teams](https://github.com/ever-co/teams) | [Task management UI](https://github.com/ever-co/teams/pull/365) · [Build fixes](https://github.com/ever-co/teams/pull/388) |
 | [p5.js](https://github.com/processing/p5.js) | [Hindi localization](https://github.com/processing/p5.js-website-legacy/pull/1154) · [Translations](https://github.com/processing/p5.js-website-legacy/pull/1127) |
 
-[All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahimanshu-malviya15&type=pullrequests) · [GitHub contribution calendar](https://github.com/himanshu-malviya15)
+[All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahimanshu-malviya15&type=pullrequests)
 
 ## Selected builds
 
