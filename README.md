@@ -24,7 +24,7 @@ I'm a software engineer based in Bengaluru, India. At **NetApp**, I work across 
 ## Open source
 
 <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahimanshu-malviya15+-user%3Ahimanshu-malviya15&type=pullrequests">
-  <img src="./assets/open-source-footprint.svg" width="100%" alt="Lifetime open-source contributions: 67 public merged PRs across 40 external repositories and 36 repository owners" />
+  <img src="./assets/open-source-impact.svg" width="100%" alt="Lifetime open-source contributions: 67 public merged PRs across 40 external repositories and 36 repository owners" />
 </a>
 
 Selected contributions include feature improvements, bug fixes, localization, and developer tooling.
