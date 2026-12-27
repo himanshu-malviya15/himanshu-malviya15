@@ -9,7 +9,7 @@ Building intelligent products, scalable APIs, and developer tools.
 [![Open to remote opportunities](https://img.shields.io/badge/Open%20to-Remote%20Opportunities-2EA043?style=flat-square)](mailto:himanshumalviya1512@gmail.com)
 [![Open-source contributor](https://img.shields.io/badge/Open%20Source-Contributor-0969DA?style=flat-square&logo=github)](#open-source)
 
-[Portfolio](https://himanshu-malviya.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/himanshumalviya1512/) · [Resume](https://himanshu-malviya.vercel.app/Himanshu_Malviya_Resume.pdf) · [Email](mailto:himanshumalviya1512@gmail.com) · [X](https://x.com/TechByHimanshu)
+[Portfolio](https://himanshu-malviya.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/himanshumalviya1512/) · [Email](mailto:himanshumalviya1512@gmail.com) · [X](https://x.com/TechByHimanshu)
 
 </div>
 
