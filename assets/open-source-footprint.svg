@@ -1,25 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="350" viewBox="0 0 840 350" role="img" aria-labelledby="title desc">
-<title id="title">Open-source contribution footprint</title>
-<desc id="desc">67 public merged pull requests across 40 repositories owned by 36 other GitHub accounts. Selected communities: Ever, 10; Rocket.Chat, 10; p5.js, 6; OpenSauced, 5; OpenMRS, 3; Meshery, 2. Merged by year: 2021, 22; 2022, 37; 2023, 5; 2024, 3. Snapshot as of December 27, 2026.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101925"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
- <linearGradient id="bar"><stop stop-color="#64d9b1"/><stop offset="1" stop-color="#3b9e87"/></linearGradient>
- <linearGradient id="year" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#265b9c"/><stop offset="1" stop-color="#78b9ff"/></linearGradient>
-</defs>
-<rect x="0.5" y="0.5" width="839" height="349" rx="15" fill="url(#bg)" stroke="#2b3b4f"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" role="img" aria-labelledby="title desc">
+<title id="title">Open-source contributions</title>
+<desc id="desc">Lifetime public merged pull requests: 67 across 40 external repositories owned by 36 GitHub accounts. Selected communities include Rocket.Chat, Ever, p5.js, OpenSauced, OpenMRS and Meshery.</desc>
+<rect x=".5" y=".5" width="839" height="199" rx="15" fill="#101925" stroke="#2b3b4f"/>
 <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif">
- <text x="25" y="29" fill="#8cabc9" font-size="11" font-weight="700" letter-spacing="1.8">PUBLIC OPEN-SOURCE FOOTPRINT</text>
- <text x="25" y="77" fill="#f2f7ff" font-size="40" font-weight="720">67</text><text x="25" y="98" fill="#9fb4ca" font-size="12" font-weight="500">Merged PRs to other owners</text><text x="304" y="77" fill="#f2f7ff" font-size="40" font-weight="720">40</text><text x="304" y="98" fill="#9fb4ca" font-size="12" font-weight="500">External repositories</text><text x="565" y="77" fill="#f2f7ff" font-size="40" font-weight="720">36</text><text x="565" y="98" fill="#9fb4ca" font-size="12" font-weight="500">Distinct repository owners</text>
- <path d="M25 119 H815" stroke="#2b3b4f"/>
- <text x="25" y="144" fill="#e5eef8" font-size="14" font-weight="650">Selected communities</text>
- <text x="25" y="162" fill="#8cabc9" font-size="11">Merged pull requests</text>
- <text x="25" y="188" fill="#b8cadc" font-size="12">Ever</text><rect x="144" y="177" width="172" height="13" rx="4" fill="#202d3e"/><rect x="144" y="177" width="172" height="13" rx="4" fill="url(#bar)"/><text x="328" y="188" fill="#e8f2fc" font-size="12" font-weight="650">10</text><text x="25" y="212" fill="#b8cadc" font-size="12">Rocket.Chat</text><rect x="144" y="201" width="172" height="13" rx="4" fill="#202d3e"/><rect x="144" y="201" width="172" height="13" rx="4" fill="url(#bar)"/><text x="328" y="212" fill="#e8f2fc" font-size="12" font-weight="650">10</text><text x="25" y="236" fill="#b8cadc" font-size="12">p5.js</text><rect x="144" y="225" width="172" height="13" rx="4" fill="#202d3e"/><rect x="144" y="225" width="103.19999999999999" height="13" rx="4" fill="url(#bar)"/><text x="328" y="236" fill="#e8f2fc" font-size="12" font-weight="650">6</text><text x="25" y="260" fill="#b8cadc" font-size="12">OpenSauced</text><rect x="144" y="249" width="172" height="13" rx="4" fill="#202d3e"/><rect x="144" y="249" width="86" height="13" rx="4" fill="url(#bar)"/><text x="328" y="260" fill="#e8f2fc" font-size="12" font-weight="650">5</text><text x="25" y="284" fill="#b8cadc" font-size="12">OpenMRS</text><rect x="144" y="273" width="172" height="13" rx="4" fill="#202d3e"/><rect x="144" y="273" width="51.599999999999994" height="13" rx="4" fill="url(#bar)"/><text x="328" y="284" fill="#e8f2fc" font-size="12" font-weight="650">3</text><text x="25" y="308" fill="#b8cadc" font-size="12">Meshery</text><rect x="144" y="297" width="172" height="13" rx="4" fill="#202d3e"/><rect x="144" y="297" width="34.4" height="13" rx="4" fill="url(#bar)"/><text x="328" y="308" fill="#e8f2fc" font-size="12" font-weight="650">2</text>
- <path d="M383 136 V313" stroke="#2b3b4f"/>
- <text x="406" y="144" fill="#e5eef8" font-size="14" font-weight="650">Contribution history</text>
- <text x="406" y="162" fill="#8cabc9" font-size="11">Public external merged PRs • 2021–2024</text>
- <line x1="432" x2="811" y1="294" y2="294" stroke="#26374a" stroke-width="0.7"/><text x="425" y="297" fill="#7e95ad" font-size="10" text-anchor="end">0</text><line x1="432" x2="811" y1="265" y2="265" stroke="#26374a" stroke-width="0.7"/><text x="425" y="268" fill="#7e95ad" font-size="10" text-anchor="end">10</text><line x1="432" x2="811" y1="236" y2="236" stroke="#26374a" stroke-width="0.7"/><text x="425" y="239" fill="#7e95ad" font-size="10" text-anchor="end">20</text><line x1="432" x2="811" y1="207" y2="207" stroke="#26374a" stroke-width="0.7"/><text x="425" y="210" fill="#7e95ad" font-size="10" text-anchor="end">30</text><line x1="432" x2="811" y1="178" y2="178" stroke="#26374a" stroke-width="0.7"/><text x="425" y="181" fill="#7e95ad" font-size="10" text-anchor="end">40</text>
- <rect x="455" y="230.2" width="47" height="63.8" rx="4" fill="url(#year)"/><text x="478.5" y="223.2" text-anchor="middle" fill="#e8f2fc" font-size="13" font-weight="650">22</text><text x="478.5" y="311" text-anchor="middle" fill="#9fb4ca" font-size="11">2021</text><rect x="546" y="186.7" width="47" height="107.3" rx="4" fill="url(#year)"/><text x="569.5" y="179.7" text-anchor="middle" fill="#e8f2fc" font-size="13" font-weight="650">37</text><text x="569.5" y="311" text-anchor="middle" fill="#9fb4ca" font-size="11">2022</text><rect x="637" y="279.5" width="47" height="14.5" rx="4" fill="url(#year)"/><text x="660.5" y="272.5" text-anchor="middle" fill="#e8f2fc" font-size="13" font-weight="650">5</text><text x="660.5" y="311" text-anchor="middle" fill="#9fb4ca" font-size="11">2023</text><rect x="728" y="285.3" width="47" height="8.7" rx="4" fill="url(#year)"/><text x="751.5" y="278.3" text-anchor="middle" fill="#e8f2fc" font-size="13" font-weight="650">3</text><text x="751.5" y="311" text-anchor="middle" fill="#9fb4ca" font-size="11">2024</text>
- <text x="25" y="335" fill="#91a5b9" font-size="10">GitHub search snapshot • Dec 27, 2026 • excludes PRs in my own repositories</text>
- <text x="815" y="335" text-anchor="end" fill="#91a5b9" font-size="10">@himanshu-malviya15</text>
+  <text x="24" y="30" fill="#8cabc9" font-size="12" font-weight="700">LIFETIME PUBLIC OPEN-SOURCE CONTRIBUTIONS</text>
+  <rect x="24" y="44" width="252" height="87" rx="10" fill="#162437" stroke="#2b3b4f"/>
+  <rect x="294" y="44" width="252" height="87" rx="10" fill="#162437" stroke="#2b3b4f"/>
+  <rect x="564" y="44" width="252" height="87" rx="10" fill="#162437" stroke="#2b3b4f"/>
+  <text x="40" y="87" fill="#64d9b1" font-size="36" font-weight="700">67</text>
+  <text x="40" y="113" fill="#c4d5e5" font-size="13">Merged PRs to other owners</text>
+  <text x="310" y="87" fill="#78b9ff" font-size="36" font-weight="700">40</text>
+  <text x="310" y="113" fill="#c4d5e5" font-size="13">External repositories</text>
+  <text x="580" y="87" fill="#d1b8ff" font-size="36" font-weight="700">36</text>
+  <text x="580" y="113" fill="#c4d5e5" font-size="13">Distinct repository owners</text>
+  <text x="24" y="154" fill="#8cabc9" font-size="12">Selected communities</text>
+  <text x="24" y="177" fill="#e5eef8" font-size="14" font-weight="600">Rocket.Chat  ·  Ever  ·  p5.js  ·  OpenSauced  ·  OpenMRS  ·  Meshery</text>
 </g>
 </svg>
